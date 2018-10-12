@@ -2,7 +2,7 @@
 - [介绍](https://github.com/ainilili/ourbatis/wiki/%E4%BB%8B%E7%BB%8D)
 - [原理解析](https://github.com/ainilili/ourbatis/wiki/%E5%8E%9F%E7%90%86%E8%A7%A3%E6%9E%90)
 ### 轻松起步
-- [快速入门](https://github.com/ainilili/ourbatis/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)demo参考
+- [快速入门](https://github.com/ainilili/ourbatis/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
 ### 配置介绍
 - [配置参数](https://github.com/ainilili/ourbatis/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0)
 - [元数据映射](https://github.com/ainilili/ourbatis/wiki/%E5%85%83%E6%95%B0%E6%8D%AE%E6%98%A0%E5%B0%84)
