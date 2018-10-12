@@ -5,7 +5,7 @@
 - [快速入门](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) 如果快速安装ourbatis及获取一个实例demo参考
 ### 配置介绍
 - [初始参数](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) ourbatis的一些初始化配置参数介绍
-- [Mapper映射](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) mapper映射的作用及元数据的来源
+- [元数据映射](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) 元数据的映射及作用
   - [注解](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) ourbatis注解相关介绍
   - [Wrapper包装器](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) 元数据包装器介绍
 - [模板解析](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) 轻量级超文本解析器
