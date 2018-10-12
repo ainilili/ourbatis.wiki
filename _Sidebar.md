@@ -1,9 +1,9 @@
-## Hello
+## 了解
 - [介绍](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
 - [原理解析](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-## Getting Started
+## 起步
 - [快速入门](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-## Configuration
+## 深入
 - [初始参数](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
 - [Mapper映射](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
 - [注解](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
