@@ -7,7 +7,7 @@
 - [初始参数](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
 - [Mapper映射](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
   - [注解](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-  - [包装器](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) 
+  - [Wrapper包装器](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) 
 - [模板解析](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
 - [模板渲染](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
 - [模板扩展标签](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
