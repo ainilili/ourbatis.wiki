@@ -1,13 +1,13 @@
 ### 了解一下
-- [介绍](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-- [原理解析](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
+- [介绍](https://github.com/ainilili/ourbatis/wiki/%E4%BB%8B%E7%BB%8D)
+- [原理解析](https://github.com/ainilili/ourbatis/wiki/%E5%8E%9F%E7%90%86%E8%A7%A3%E6%9E%90)
 ### 轻松起步
-- [快速入门](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
+- [快速入门](https://github.com/ainilili/ourbatis/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)demo参考
 ### 配置介绍
-- [初始参数](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-- [元数据映射](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-  - [注解](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-  - [Wrapper包装器](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar) 
-- [模板解析](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-- [模板渲染](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
-- [模板扩展标签](https://github.com/ainilili/ourbatis/wiki/_new?wiki%5Bname%5D=_Sidebar)
+- [配置参数](https://github.com/ainilili/ourbatis/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0)
+- [元数据映射](https://github.com/ainilili/ourbatis/wiki/%E5%85%83%E6%95%B0%E6%8D%AE%E6%98%A0%E5%B0%84)
+  - [注解](https://github.com/ainilili/ourbatis/wiki/%E6%B3%A8%E8%A7%A3)
+  - [Wrapper包装器](https://github.com/ainilili/ourbatis/wiki/Wrapper%E5%8C%85%E8%A3%85%E5%99%A8)
+- [模板解析](https://github.com/ainilili/ourbatis/wiki/%E6%A8%A1%E6%9D%BF%E8%A7%A3%E6%9E%90)
+- [模板渲染](https://github.com/ainilili/ourbatis/wiki/%E6%A8%A1%E6%9D%BF%E6%B8%B2%E6%9F%93)
+- [自定义渲染](https://github.com/ainilili/ourbatis/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B8%B2%E6%9F%93)
