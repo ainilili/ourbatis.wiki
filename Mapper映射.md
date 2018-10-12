@@ -3,7 +3,6 @@ Ourbatis的工作原理是用实体类去映射表字段作为模板渲染的基
 
 ![ourbatis mapping](https://github.com/ainilili/ourbatis/blob/master/doc/images/ourbatis-mapping.jpg)
 
-## 元数据
 另一种方向可以将Mapper看成元数据的制造者，因为它内部含有很多的**包装器**（之后将会讲到），类似于工厂制造加工的概念。Mapper需要的入参对象是```Class<? extends Object>```，每次映射都将会产生一个Table对象，它包含着相关的元数据：
 字段名 | 类型 | 含义
 ---|---|---
